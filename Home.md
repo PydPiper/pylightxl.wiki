@@ -1,1 +1,1 @@
-[Readme](https://github.com/PydPiper/pylightxl/Readme.md)
+[Readme](https://github.com/PydPiper/pylightxl/README.md)
