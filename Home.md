@@ -1,1 +1,1 @@
-[Readme](https://github.com/PydPiper/pylightxl/README.md)
+### [See Readme for more information](https://github.com/PydPiper/pylightxl/blob/master/README.md)
